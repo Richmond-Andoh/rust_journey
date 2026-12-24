@@ -47,4 +47,37 @@ fn main() {
     } else {
         println!("Wrong guess! The secret number was {}.", secret_number);
     }
+
+
+    let age = 23;
+    let weight: u32 = 70;
+    let age_message = if age >= 18 {
+        "you are an adult"
+    } else {
+        "You're a minor"
+    };
+
+    println!("Age check: {}", age_message);
+    println!("Weight: {}", weight);
+
+
+    // Scaler Type Example
+    let x: u32 = 10; // Non-negative 32-bit integer
+    let num: i32 = -5; // Signed 32-bit integer, default for number if you don't specify type
+    let temperature: f64 = 36.6; // 64-bit floating-point number for decimal values
+    let is_student: bool = true; // Boolean type for true/false values
+    let grade: char = 'A'; // Character type for single Unicode characters
+
+    println!("Age: {}, Weight: {}, X: {}, Num: {}, Temperature: {}, Is Student: {}, Grade: {}", age, weight, x, num, temperature, is_student, grade);
+
+
+    // Compound Type Example(lets you store multiple values in a single variable)
+
+    //Tupple
+    let person: (&str, u32) = ("Alice", 23);
+    println!("{} is {} years old!", person.0, person.1);
+
+    //Array
+    let people: [&str; 5] = ["Kofi","Ama", "Kwame", "Kwaku", "Akosuah"];
+    println!("People: {:?}", people);
 }
